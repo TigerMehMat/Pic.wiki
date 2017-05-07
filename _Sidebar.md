@@ -1,1 +1,1 @@
-Разработано сайтом [s-tiger.ru](s-tiger.ru)
+Разработано сайтом [s-tiger.ru](http://s-tiger.ru)
